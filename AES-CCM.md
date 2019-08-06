@@ -11,5 +11,6 @@
 * [Tock (A secure embedded operating system for Cortex-M based microcontrollers)](https://github.com/tock/tock/blob/master/capsules/src/aes_ccm.rs)
 
 ### C
+Self-contained implementations may be transpiled using [c2rust](https://github.com/immunant/c2rust).
 * [TinyCrypt Cryptographic Library](https://github.com/intel/tinycrypt/blob/master/lib/source/ccm_mode.c)
 * [hostapd/wpa_supplicant](https://w1.fi/cgit/hostap/tree/src/crypto/aes-ccm.c)
